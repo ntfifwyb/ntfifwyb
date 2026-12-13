@@ -34,6 +34,7 @@ CONTACT = ["Listening on email.socket.", "Listening on linkedin.socket.",
 
 ROWS = 8  # lines visible at once
 LH = 18  # line height
+BASE = 14  # baseline within a line: glyphs stay inside their own 18px row, so the clip never cuts a neighbour
 SIZE = 13  # font size
 CHAR = 0.6 * SIZE  # width of a monospace character
 PAD = 12
@@ -65,9 +66,9 @@ def draw():
     n = len(log)
     w = round(PAD * 2 + CHAR * max(len(t) + 9 for _, t in log))
     h = PAD * 2 + LH * ROWS
-    body = "".join(f'<text y="{i * LH}">{row(s, t)}</text>' for i, (s, t) in enumerate(log))
+    body = "".join(f'<text y="{i * LH + BASE}">{row(s, t)}</text>' for i, (s, t) in enumerate(log))
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" xml:space="preserve" role="img" aria-label="A boot log that never ends: one line per project" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="{SIZE}">
-<style>text{{fill:#8b8b8b;dominant-baseline:hanging}}tspan{{fill:#f0f0f0;font-weight:700}}tspan.w{{fill:#5a5a5a;font-weight:700}}#l{{animation:s {n * STEP:g}s steps({n}) infinite}}@keyframes s{{to{{transform:translateY(-{n * LH}px)}}}}@media (prefers-reduced-motion:reduce){{#l{{animation:none}}}}</style>
+<style>text{{fill:#8b8b8b}}tspan{{fill:#f0f0f0;font-weight:700}}tspan.w{{fill:#5a5a5a;font-weight:700}}#l{{animation:s {n * STEP:g}s steps({n}) infinite}}@keyframes s{{to{{transform:translateY(-{n * LH}px)}}}}@media (prefers-reduced-motion:reduce){{#l{{animation:none}}}}</style>
 <rect width="100%" height="100%" fill="#000"/>
 <clipPath id="v"><rect width="{w}" height="{ROWS * LH}"/></clipPath>
 <g transform="translate({PAD} {PAD})" clip-path="url(#v)"><g id="l"><g id="c">{body}</g><use href="#c" y="{n * LH}"/></g></g>
