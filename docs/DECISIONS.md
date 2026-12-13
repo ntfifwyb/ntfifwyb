@@ -239,3 +239,23 @@ Reason: asked by the user.
 
 Choice: "portfolio · email · linkedin", lowercase, all unlinked for now; each becomes a link once its URL exists (the portfolio site is a later project).
 Reason: the user's choice; they prefer the lowercase look.
+
+## 2026-12-13: New direction
+
+Choice: replace the project web, links table and contact line with an endless systemd-style boot log (one animated SVG, true black, greys only), whose lines are the projects as services and the groups as targets. Docs/BRIEF.md is rewritten for it.
+Reason: the user now has a portfolio website and wanted something creative here, in the style of their repos (lightweight, monochrome, terminal-like). They chose the boot log, made of their projects, looping instead of ending at a login prompt, with systemd-style lines.
+
+## 2026-12-13: Contact line
+
+Choice: it moves into the log as `Listening on email.socket.`, `Listening on linkedin.socket.` and `Reached target portfolio.target.`; the README has no text besides the image.
+Reason: agreed by the user with the new direction.
+
+## 2026-12-13: Empty groups
+
+Choice: shown as `[ WAIT ] Starting <group>.target...` (the old "coming soon"). (decided by Claude, pending review)
+Reason: keeps the coming-soon groups in the log's own language.
+
+## 2026-12-13: Projects added and dropped (decided by Claude, pending review)
+
+Choice: lix (Tools) and inpdcmprssr (Optimization) added; the ituzaingostudio organization dropped from Games (it's an organization, not a project); portfolio, m1n1, linux and forks stay out.
+Reason: lix and inpdcmprssr were missing from the old list; every line is now a project.
