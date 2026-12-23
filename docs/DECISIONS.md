@@ -200,7 +200,7 @@ Reason: the user gave the Gmail address and asked whether to buy a domain; a dom
 Choice: "AI-focused developer building everything from bureaucracy tools to compression tools."
 Reason: tidied from the user's wording ("building anything from bureaucracy tools to compression tools"); role and focus first, which recruiters skim for.
 
-## 2026-11-25: Where do freeCodeCamp, notebooks, format-to-format, claude-toolkit and project-backlog go? (decided by Claude, pending review)
+## 2026-11-25: Where do freeCodeCamp, notebooks, format-to-format, claude-toolkit and project-backlog go? (decided by Claude)
 
 Choice: freeCodeCamp and notebooks in Pedagogy; the others in Tools. Left out: claude-handoffs (internal), winget-pkgs (fork) and this repo.
 Reason: closest existing groups; every project is shown.
@@ -252,10 +252,10 @@ Reason: agreed by the user with the new direction.
 
 ## 2026-12-13: Empty groups
 
-Choice: shown as `[ WAIT ] Starting <group>.target...` (the old "coming soon"). (decided by Claude, pending review)
+Choice: shown as `[ WAIT ] Starting <group>.target...` (the old "coming soon"). (decided by Claude)
 Reason: keeps the coming-soon groups in the log's own language.
 
-## 2026-12-13: Projects added and dropped (decided by Claude, pending review)
+## 2026-12-13: Projects added and dropped (decided by Claude)
 
 Choice: lix (Tools) and inpdcmprssr (Optimization) added; the ituzaingostudio organization dropped from Games (it's an organization, not a project); portfolio, m1n1, linux and forks stay out.
 Reason: lix and inpdcmprssr were missing from the old list; every line is now a project.
